@@ -6,7 +6,9 @@ By day I'm an AI QA Engineer. I test LLM copilots and RAG pipelines, which mostl
 
 ### Things I've built
 
-**[RAGProbe](https://github.com/khushi-git-7/ragprobe)**: an evaluation and regression harness for RAG/LLM apps. It treats a prompt change like a code change: measure retrieval, check the answer is grounded, compare against a baseline, and fail CI when quality quietly slips. Because "it seemed fine when I tried it once" is not a test plan.
+**[RAGProbe](https://github.com/khushi-git-7/ragprobe)**: an open-source tool that attacks LLM and RAG apps the way the OWASP Top 10 for LLM Applications describes, proves every hit with a planted canary instead of asking another model to judge, and fails CI when a change makes things worse. It started as an evaluation and regression harness for RAG answers, and still is one. Method and results: [technical report](https://doi.org/10.5281/zenodo.24543112).
+
+**[Crowd Shield](https://github.com/khushi-git-7/Crowd_shield)**: crowd-density monitoring for Indian public spaces, rebuilt from our four-person final-year project. It counts heads in photos and video (86.1% accurate on packed crowds and 92.1% on street scenes in the ShanghaiTech test sets), turns counts into people per m², raises a movement alarm and plans where to move people. It also taught me humility: on a Mumbai railway platform, the first version counted the gravel between the tracks as 1,267 people. There were 415. [Live app](https://crowd-shield-india.streamlit.app) · [technical report](https://doi.org/10.5281/zenodo.24543018).
 
 **[TestVerse](https://github.com/khushi-git-7/Saucedemo-playwright-framework)**: an e-commerce UI and API automation framework in Playwright and Pytest. Page objects, data-driven tests, parallel runs, Docker, and CI that keeps screenshots, video and traces of every failure, so nobody has to say "works on my machine".
 
